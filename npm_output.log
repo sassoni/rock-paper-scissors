@@ -1,0 +1,3 @@
+
+> AwesomeProject@0.0.1 web
+> webpack-dev-server --config ./web/webpack.config.js --mode development
